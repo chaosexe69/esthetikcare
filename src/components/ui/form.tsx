@@ -1,7 +1,6 @@
 "use client"
 
 import * as React from "react"
-import { Field as FieldPrimitive } from "@base-ui/react/field"
 import {
   FormProvider as RHFProvider,
   useFormContext,
@@ -76,11 +75,11 @@ function FormItem({
 function FormLabel({
   className,
   ...props
-}: FieldPrimitive.Label.Props) {
+}: React.ComponentProps<"label">) {
   const { error } = useFormField()
 
   return (
-    <FieldPrimitive.Label
+    <label
       data-slot="form-label"
       className={cn(
         "font-heading text-sm font-medium leading-none",
